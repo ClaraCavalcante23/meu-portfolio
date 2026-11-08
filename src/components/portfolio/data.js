@@ -2,7 +2,7 @@
 export const profile = {
   firstName: "Clara",
   name: "Clara Cavalcante",
-  initials: ["C", "C", "JS"],
+  initials: ["C", "C"],
   role: "Desenvolvedora Front-end",
   email: "seuemail@exemplo.com",
   linkedin: "https://www.linkedin.com/",
