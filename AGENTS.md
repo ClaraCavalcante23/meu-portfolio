@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- App code is plain React JSX (`.jsx`/`.js`) under `src/components/`; route files in `src/routes/` stay as thin `.tsx` wrappers because the router generator and framework types expect them. Why: the owner wants React without TypeScript.
+- Editable portfolio content (name, links, texts, projects) lives in `src/components/portfolio/data.js`. Why: one place to update personal info.
