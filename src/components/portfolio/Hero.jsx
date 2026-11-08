@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import heroPortrait from "@/assets/hero-portrait.png";
+import heroPortrait from "@/assets/hero-portrait-clara.png";
 import { profile } from "./data";
 
 function useTypewriter(text, speed = 120) {
