@@ -28,9 +28,9 @@ export default function Skills() {
                   onMouseLeave={() => setActive(null)}
                   onBlur={() => setActive(null)}
                   aria-label={skill.name}
-                  className="flex aspect-square w-full items-center justify-center rounded-3xl bg-tile text-6xl text-ink-raised transition-all hover:-translate-y-1 hover:bg-blush hover:shadow-glow sm:text-7xl"
+                  className="shine group flex aspect-square w-full items-center justify-center rounded-3xl bg-tile text-6xl text-ink-raised transition-all duration-300 hover:-translate-y-2 hover:scale-105 hover:bg-blush hover:shadow-glow active:scale-95 sm:text-7xl"
                 >
-                  <skill.Icon />
+                  <skill.Icon className="relative z-10 transition-transform duration-500 group-hover:scale-110 group-hover:-rotate-6" />
                 </button>
               </li>
             ))}

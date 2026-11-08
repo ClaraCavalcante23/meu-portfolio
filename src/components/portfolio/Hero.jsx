@@ -39,7 +39,7 @@ export default function Hero() {
             href={profile.linkedin}
             target="_blank"
             rel="noreferrer"
-            className="mt-10 flex h-24 w-full max-w-xl items-center justify-center rounded-full bg-blush text-3xl font-semibold tracking-[0.3em] text-blush-foreground shadow-glow transition-transform hover:scale-[1.02] hover:bg-blush-deep"
+            className="shine animate-glow-pulse mt-10 flex h-24 w-full max-w-xl items-center justify-center rounded-full bg-blush text-3xl font-semibold tracking-[0.3em] text-blush-foreground transition-all duration-300 hover:scale-105 hover:bg-blush-deep hover:tracking-[0.45em] active:scale-95"
           >
             Linkedin
           </a>
