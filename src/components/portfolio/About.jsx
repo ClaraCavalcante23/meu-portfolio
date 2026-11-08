@@ -1,4 +1,4 @@
-import aboutCharacter from "@/assets/about-character.png";
+import aboutCharacter from "@/assets/about-character-clara.png";
 import { aboutParagraphs, profile } from "./data";
 
 export default function About() {
