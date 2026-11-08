@@ -3,7 +3,7 @@ export const profile = {
   firstName: "Clara",
   name: "Clara Cavalcante",
   initials: ["C", "C"],
-  role: "Desenvolvedora Front-end",
+  role: "Desenvolvedora Full Stack",
   email: "seuemail@exemplo.com",
   linkedin: "https://www.linkedin.com/",
   github: "https://github.com/",
@@ -18,7 +18,7 @@ export const navLinks = [
 
 export const aboutParagraphs = [
   "Meu nome é Clara Cavalcante e sou apaixonada por tecnologia. Escreva aqui como foi seu primeiro contato com programação e o que te fez escolher o desenvolvimento web.",
-  "Hoje trabalho com tecnologias voltadas para o Front-end. Conte aqui o que você gosta de criar, seus interesses e o que está estudando no momento.",
+  "Hoje trabalho com tecnologias de Front-end e Back-end. Conte aqui o que você gosta de criar, seus interesses e o que está estudando no momento.",
 ];
 
 // Troque "comingSoon: true" por false e preencha title/link quando o projeto estiver pronto

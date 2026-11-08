@@ -6,9 +6,9 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Portfólio | Clara Cavalcante" },
-      { name: "description", content: "Portfólio de Clara Cavalcante, desenvolvedora Front-end." },
+      { name: "description", content: "Portfólio de Clara Cavalcante, desenvolvedora Full Stack." },
       { property: "og:title", content: "Portfólio | Clara Cavalcante" },
-      { property: "og:description", content: "Portfólio de Clara Cavalcante, desenvolvedora Front-end." },
+      { property: "og:description", content: "Portfólio de Clara Cavalcante, desenvolvedora Full Stack." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
