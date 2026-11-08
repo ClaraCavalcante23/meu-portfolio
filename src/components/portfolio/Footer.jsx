@@ -21,7 +21,7 @@ export default function Footer() {
             target="_blank"
             rel="noreferrer"
             aria-label="GitHub"
-            className="flex h-16 w-16 items-center justify-center rounded-xl bg-tile text-4xl text-ink transition-colors hover:bg-blush"
+            className="shine flex h-16 w-16 items-center justify-center rounded-xl bg-tile text-4xl text-ink transition-all duration-300 hover:-translate-y-1 hover:scale-110 hover:bg-blush hover:shadow-glow active:scale-95"
           >
             <FaGithub />
           </a>
@@ -30,7 +30,7 @@ export default function Footer() {
             target="_blank"
             rel="noreferrer"
             aria-label="LinkedIn"
-            className="flex h-16 w-16 items-center justify-center rounded-xl bg-tile text-4xl text-ink transition-colors hover:bg-blush"
+            className="shine flex h-16 w-16 items-center justify-center rounded-xl bg-tile text-4xl text-ink transition-all duration-300 hover:-translate-y-1 hover:scale-110 hover:bg-blush hover:shadow-glow active:scale-95"
           >
             <FaLinkedinIn />
           </a>
