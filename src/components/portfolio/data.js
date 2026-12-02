@@ -6,9 +6,9 @@ export const profile = {
   name: "Clara Cavalcante",
   initials: ["C", "C"],
   role: "Desenvolvedora Full Stack",
-  email: "seuemail@exemplo.com",
-  linkedin: "https://www.linkedin.com/",
-  github: "https://github.com/",
+  email: "clarawork2003@gmail.com",
+  linkedin: "https://www.linkedin.com/in/maria-clara-cavalcante-costa-757862225/",
+  github: "https://github.com/ClaraCavalcante23",
 };
 
 export const navLinks = [
@@ -19,8 +19,8 @@ export const navLinks = [
 ];
 
 export const aboutParagraphs = [
-  "Meu nome é Clara Cavalcante e sou apaixonada por tecnologia. Escreva aqui como foi seu primeiro contato com programação e o que te fez escolher o desenvolvimento web.",
-  "Hoje trabalho com tecnologias de Front-end e Back-end. Conte aqui o que você gosta de criar, seus interesses e o que está estudando no momento.",
+  "Meu contato com a tecnologia começou muito antes de eu pensar em transformá-la em uma profissão. Desde cedo, os computadores e os jogos digitais despertavam minha curiosidade. O que inicialmente era apenas uma forma de diversão acabou se tornando um interesse cada vez maior por entender o universo tecnológico.",
+  "Foi esse interesse que me levou a escolher Análise e Desenvolvimento de Sistemas. Hoje, estou construindo minha trajetória na programação, explorando novas tecnologias e desenvolvendo minhas habilidades com o objetivo de me tornar uma desenvolvedora Full Stack.",
 ];
 
 // Troque "comingSoon: true" por false e preencha title/link quando o projeto estiver pronto
@@ -30,7 +30,7 @@ export const projects = [
     title: "Hiper Filmes",
     comingSoon: false,
     image: hiperFilmesPreview.url,
-    description: "Catálogo de filmes com busca, categorias e detalhes de cada título, integrado a uma API.",
+    description: "Meu primeiro projeto! Catálogo de filmes com busca, categorias e detalhes de cada título.",
     technologies: ["React", "TypeScript", "CSS"],
     link: "https://github.com/ClaraCavalcante23/Hiper-Filmes",
   },
