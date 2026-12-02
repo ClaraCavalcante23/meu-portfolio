@@ -1,4 +1,5 @@
 import { useState } from "react";
+import hiperFilmesPreview from "@/assets/capa-projeto-1.png";
 import { FaGithub } from "react-icons/fa";
 import { ArrowUpRight, Code2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -17,7 +18,7 @@ function ProjectCard({ project, index }) {
             <span className="text-lg font-bold text-blush">EM BREVE</span>
           </div>
         ) : (
-          <img src={project.image} alt="Tela do catálogo Hiper Filmes: busca, menu e três cartões de filmes" loading="lazy" className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none" />
+          <img src={hiperFilmesPreview} alt="Tela do catálogo Hiper Filmes: busca, menu e três cartões de filmes" loading="lazy" className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none" />
         )}
       </div>
 
