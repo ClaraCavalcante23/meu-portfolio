@@ -1,26 +1,52 @@
 import { useState } from "react";
 import { FaGithub } from "react-icons/fa";
+import { ArrowUpRight, Code2 } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import { profile, projects } from "./data";
 
 function ProjectCard({ project, index }) {
   return (
     <article
       style={{ animationDelay: `${index * 90}ms` }}
-      className="animate-card-pop group shine relative aspect-[16/10] cursor-pointer rounded-3xl bg-tile transition-all duration-500 ease-out hover:z-10 hover:scale-[1.06] hover:bg-blush hover:shadow-glow"
+      aria-label={project.comingSoon ? `${project.title} — em breve` : project.title}
+      className="animate-card-pop group shine relative flex h-full flex-col overflow-hidden rounded-3xl border border-blush/50 bg-ink-soft p-5 transition-all duration-500 ease-out hover:z-10 hover:-translate-y-2 hover:border-blush hover:shadow-glow motion-reduce:transform-none motion-reduce:transition-none"
     >
-      {project.comingSoon ? (
-        <div className="absolute inset-0 flex items-center justify-center overflow-hidden rounded-3xl">
-          <div className="ribbon ribbon-shimmer flex h-20 w-[160%] items-center justify-center transition-all duration-500 group-hover:h-24">
-            <span className="text-xl font-bold tracking-[0.2em] text-blush transition-all duration-500 group-hover:tracking-[0.4em]">
-              EM BREVE
-            </span>
+      <div className="relative flex aspect-[16/9] shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-blush/20 bg-ink">
+        {project.comingSoon ? (
+          <div className="ribbon ribbon-shimmer absolute flex h-14 w-[160%] items-center justify-center transition-all duration-500 group-hover:h-16">
+            <span className="text-lg font-bold text-blush">EM BREVE</span>
           </div>
-        </div>
-      ) : (
-        <a href={project.link} className="flex h-full items-end p-6">
-          <h3 className="text-2xl font-bold text-blush-foreground">{project.title}</h3>
-        </a>
-      )}
+        ) : (
+          <img src={project.image} alt="Tela do catálogo Hiper Filmes" loading="lazy" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none" />
+        )}
+      </div>
+
+      <div className="mt-5 flex min-h-7 flex-wrap items-center gap-2">
+        {project.comingSoon ? (
+          <span className="rounded-full bg-blush/10 px-3 py-1 text-xs font-semibold text-blush">Em desenvolvimento</span>
+        ) : project.technologies?.map((technology) => (
+          <span key={technology} className="rounded-full bg-blush/10 px-3 py-1 text-xs font-semibold text-blush">{technology}</span>
+        ))}
+      </div>
+
+      <h3 className="mt-4 text-2xl font-bold text-blush">{project.title}</h3>
+      <p className="mt-3 flex-1 text-sm leading-relaxed text-muted-foreground">
+        {project.comingSoon ? "Novas ideias e experiências estão ganhando forma. Em breve, mais um projeto por aqui." : project.description}
+      </p>
+
+      <div className="mt-6">
+        {project.comingSoon ? (
+          <Button disabled variant="outline" className="h-11 w-full rounded-full border-blush/30 bg-transparent text-blush disabled:opacity-60">
+            <Code2 /> Em breve
+          </Button>
+        ) : (
+          <Button asChild className="shine h-11 w-full rounded-full bg-blush text-blush-foreground transition-all hover:scale-[1.02] hover:bg-blush-deep active:scale-95">
+            <a href={project.link} target="_blank" rel="noopener noreferrer" aria-label={`Ver código de ${project.title} no GitHub`}>
+              <FaGithub /> Ver código <ArrowUpRight />
+            </a>
+          </Button>
+        )}
+      </div>
     </article>
   );
 }
@@ -41,12 +67,13 @@ export default function Projects() {
         </div>
 
         <div className="mt-12 flex flex-col items-center gap-8">
-          <button
+          <Button
             onClick={() => setShowAll(!showAll)}
-            className="shine w-80 rounded-full bg-ink-raised py-3 text-lg font-semibold text-foreground transition-all duration-300 hover:scale-105 hover:bg-blush hover:text-blush-foreground hover:shadow-glow active:scale-95"
+            aria-expanded={showAll}
+            className="shine h-auto w-80 max-w-full rounded-full bg-ink-raised py-3 text-lg font-semibold text-foreground transition-all duration-300 hover:scale-105 hover:bg-blush hover:text-blush-foreground hover:shadow-glow active:scale-95"
           >
             {showAll ? "Ver menos" : "Ver mais"}
-          </button>
+          </Button>
 
           <a
             href={profile.github}

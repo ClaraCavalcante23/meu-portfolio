@@ -1,3 +1,5 @@
+import hiperFilmesPreview from "@/assets/hiper-filmes-preview.webp.asset.json";
+
 // Edite aqui suas informações pessoais
 export const profile = {
   firstName: "Clara",
@@ -23,7 +25,15 @@ export const aboutParagraphs = [
 
 // Troque "comingSoon: true" por false e preencha title/link quando o projeto estiver pronto
 export const projects = [
-  { id: 1, title: "Projeto 1", comingSoon: true },
+  {
+    id: 1,
+    title: "Hiper Filmes",
+    comingSoon: false,
+    image: hiperFilmesPreview.url,
+    description: "Catálogo de filmes com busca, categorias e detalhes de cada título, integrado a uma API.",
+    technologies: ["React", "TypeScript", "CSS"],
+    link: "https://github.com/ClaraCavalcante23/Hiper-Filmes",
+  },
   { id: 2, title: "Projeto 2", comingSoon: true },
   { id: 3, title: "Projeto 3", comingSoon: true },
   { id: 4, title: "Projeto 4", comingSoon: true },
