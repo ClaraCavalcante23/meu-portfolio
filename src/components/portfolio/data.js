@@ -1,4 +1,4 @@
-import hiperFilmesPreview from "@/assets/hiper-filmes-preview.webp.asset.json";
+import hiperFilmesPreview from "@/assets/hiper-filmes-tela.webp.asset.json";
 
 // Edite aqui suas informações pessoais
 export const profile = {

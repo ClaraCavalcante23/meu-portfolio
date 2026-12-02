@@ -17,7 +17,7 @@ function ProjectCard({ project, index }) {
             <span className="text-lg font-bold text-blush">EM BREVE</span>
           </div>
         ) : (
-          <img src={project.image} alt="Tela do catálogo Hiper Filmes" loading="lazy" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none" />
+          <img src={project.image} alt="Tela do catálogo Hiper Filmes: busca, menu e três cartões de filmes" loading="lazy" className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none" />
         )}
       </div>
 
